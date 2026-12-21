@@ -117,3 +117,5 @@ controlado, com contas ficticias e sem tentativa automatizada de senhas.
 
 
 # lab-brute-force-medusa-kali
+
+# OBS: Projeto feito sem o virtualbox , rodado em WSL2
